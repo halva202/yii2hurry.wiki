@@ -16,4 +16,5 @@ cmd cd:
 	yes
 
 p.s.1 не забыть настроить hosts и httpd-vhosts.conf(xampp)
+
 p.s.2 если копируем минимальную версию с гитхаба, тогда сразу cmd и делаем composer.update
