@@ -25,7 +25,9 @@ composer update
 
 	yii migrate
 
-	yes
+	yes (after my advice: No)
+
+
 
 
 p.s. не забыть настроить hosts и httpd-vhosts.conf(xampp)
