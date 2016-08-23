@@ -16,10 +16,16 @@ cmd cd:
 composer update
 
 - написать следующее:
+
 	init.bat
+
 	0
+
 	yes
+
 	yii migrate
+
 	yes
+
 
 p.s. не забыть настроить hosts и httpd-vhosts.conf(xampp)
