@@ -33,3 +33,5 @@ composer update
 p.s. не забыть настроить hosts и httpd-vhosts.conf(xampp)
 
 p.s.2 в /common/config/main.php можно раскомментировать строчку с языком
+
+p.s.3 вроде как коммит d7d1 самый актуальный
