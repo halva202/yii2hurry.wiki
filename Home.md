@@ -35,3 +35,5 @@ p.s. не забыть настроить hosts и httpd-vhosts.conf(xampp)
 p.s.2 в /common/config/main.php можно раскомментировать строчку с языком
 
 p.s.3 вроде как коммит d7d1 самый актуальный
+
+p.s.4 по идее надо поменять: 1)common/config/main-local.php 2) ящик(и) в common/config/main-local.php, common/models/swiftmailer.php
